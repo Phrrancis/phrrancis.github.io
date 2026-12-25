@@ -37,5 +37,17 @@
       try { localStorage.setItem(KEY, next); } catch (e) {}
       updateToggle(btn);
     });
+
+    if (window.matchMedia) {
+      var preference = window.matchMedia('(prefers-color-scheme: dark)');
+      var onPreferenceChange = function () {
+        if (!stored()) updateToggle(btn);
+      };
+      if (preference.addEventListener) {
+        preference.addEventListener('change', onPreferenceChange);
+      } else if (preference.addListener) {
+        preference.addListener(onPreferenceChange);
+      }
+    }
   });
 })();
