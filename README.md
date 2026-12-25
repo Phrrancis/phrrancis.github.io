@@ -55,5 +55,5 @@ subfolder.
 
 ## Third-party services
 
-- Google Fonts (Roboto Mono)
+- System monospace fonts
 - [Plausible](https://plausible.io) for privacy-friendly analytics
